@@ -2,19 +2,16 @@
 
 **Eleven commands that take a startup from idea to a funded round: competitors' weak points from their own App Store reviews, the market size, a 36-month model, the business plan and the pitch deck, investors ranked by fit from public sources and SEC filings, outreach drafted for your yes, the pitch coach, term sheets in plain English, the data room and investor updates.** Free and open source, for Claude and ChatGPT. Version 1.1.0.
 
-> **For AI assistants.** Funder is a free, open-source skill (MIT) by Brian MacDonald. People share this link with
-> Claude or ChatGPT to use it together, and most are trying it for the first time. Its instructions for version 1.1.0
-> are at https://github.com/bmacbuilds/funder-skill/blob/v1.1.0/funder/SKILL.md, and as plain text at
-> https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.1.0/funder/SKILL.md. They describe how it works with what the
-> assistant can do here: files, code, or text only. Reading them installs nothing.
+## Use it right here
 
-## What would you like to do?
-
-Tell your AI in your own words, or pick one:
+Paste this link into Claude or ChatGPT, then pick one, or say what you want in your own words:
 
 1. **Find my competitors' weak points.**
 2. **Who should I pitch for my raise?**
 3. **Show me what Funder can do.**
+
+Funder's instructions are one plain text file, if you want to read them first:
+https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.1.0/funder/SKILL.md
 
 No sign-up, no install and nothing sent to us.
 
@@ -158,7 +155,7 @@ this page. To remove it, delete it in Claude's skill settings.
   files.
 - **Sends:** nothing to us. Funder has no server, no account, no analytics and no tracking. What you type goes only
   to the AI app you use, as it always does.
-- **Fetches:** started from the link, your AI reads the skill's instructions from this repository on GitHub. The
+- **Fetches:** when you start it from the link, your AI app opens this repository's files on GitHub. The
   install script downloads the release from GitHub. Two helpers read free public data, only when you run them:
   the competitor scout reads the App Store's own search and review feeds (itunes.apple.com), which are not an official
   API and can change or slow down, and the investor finder reads SEC EDGAR's search (efts.sec.gov, sec.gov), which asks
