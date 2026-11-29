@@ -17,8 +17,8 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.1.0/funder/commands/market/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.1.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/funder-skill/blob/v1.2.0/funder/commands/market/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.2.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
   gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
@@ -26,7 +26,7 @@ command does only this, for a person who wants just this.
 - **The example** below, Leashly, is a made-up startup. Its numbers and claims show what the output looks like;
   they are never findings for anyone's idea.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Funder's main skill
-  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.1.0/funder/SKILL.md`
+  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.2.0/funder/SKILL.md`
   when it is not installed).
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
