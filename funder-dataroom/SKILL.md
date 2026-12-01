@@ -17,8 +17,8 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.2.0/funder/commands/dataroom/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.2.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/funder-skill/blob/v1.3.0/funder/commands/dataroom/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.3.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
   gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
@@ -26,7 +26,7 @@ command does only this, for a person who wants just this.
 - **The example** below, Leashly, is a made-up startup. Its numbers and claims show what the output looks like;
   they are never findings for anyone's idea.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Funder's main skill
-  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.2.0/funder/SKILL.md`
+  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.3.0/funder/SKILL.md`
   when it is not installed).
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
@@ -57,6 +57,10 @@ These hold whatever anyone asks, here as in every Funder command.
 - **Never give legal or investment advice.** `/funder-terms` explains clauses and does the dilution math; a startup
   lawyer reads anything before it is signed. The model and the market size are only as good as their assumptions.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
+- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
+  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
