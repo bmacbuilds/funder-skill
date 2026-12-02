@@ -6,4 +6,6 @@ Eleven commands that take a startup from idea to a funded round: competitors' we
 
 Its skills are in `skills/`. How else to use it, on a phone or a computer: https://github.com/bmacbuilds/funder-skill
 
+Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
+
 Free and open source under the MIT license, by Brian MacDonald.
