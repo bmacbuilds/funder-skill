@@ -14,6 +14,8 @@ description: >-
 
 # Write the business plan
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Business Planner turns an idea into the document behind a raise. It sets
 up the startup's shared config (name, one-liner, the raise, the founder), lays
 out the nine sections every investor expects, and, once Claude and the

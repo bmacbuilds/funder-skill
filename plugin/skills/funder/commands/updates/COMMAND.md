@@ -13,6 +13,8 @@ description: >-
 
 # Write the investor update
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 Investor Updates is the habit that makes the next round easier. Once a month,
 a short, honest email: what the numbers did, what went well, what did not,
 what you need, and how long the money lasts. Investors who already backed you

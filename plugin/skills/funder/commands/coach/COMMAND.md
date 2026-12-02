@@ -14,6 +14,8 @@ description: >-
 
 # Practise the pitch
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Pitch Coach gets you ready for the questions that sink first calls. It
 reads the numbers the other Funder commands wrote and turns them into the
 questions a sharp investor will ask about them, with your own figures next to

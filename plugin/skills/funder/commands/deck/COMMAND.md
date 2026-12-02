@@ -14,6 +14,8 @@ description: >-
 
 # Build the pitch deck
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Pitch Deck Designer turns the plan into the ten slides a partner flips
 through in three minutes. Each slide carries one idea in a line or two, and
 the numbers come from the files, not from memory: the competitors' weak

@@ -15,6 +15,8 @@ description: >-
 
 # Read a term sheet
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Term Sheet Reader is for the day an investor says yes and sends paper.
 It does two jobs. First the arithmetic: what a SAFE really owns, what a
 priced round does to the cap table, and how much of "the valuation" is

@@ -15,23 +15,16 @@ command does only this, for a person who wants just this.
 - **Its files** (the templates and scripts named below) are in `${CLAUDE_SKILL_DIR}/../funder/commands/investors/`.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<name>/` is another
   command's folder.
-- **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
-  the same files are at
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.5.0/funder/commands/investors/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.5.0/`. If neither opens, carry on without
-  them and say which ones you could not use. Never use another release's files, and never invent what a file says.
+- **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
 - **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
   gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
   could not work out from what they gave: name each as not done, and say how they can get it.
 - **The example** below, Leashly, is a made-up startup. Its numbers and claims show what the output looks like;
   they are never findings for anyone's idea.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Funder's main skill
-  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.5.0/funder/SKILL.md`
-  when it is not installed).
+  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`).
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
-Pasted into a chat, `$ARGUMENTS` and `${CLAUDE_SKILL_DIR}` stay as they are written: the request is the
-person's own message, and the files are at the addresses above.
 
 ## Funder's rules
 
@@ -89,7 +82,7 @@ python3 "<this command's folder>/investors.py" show                             
 python3 "<this command's folder>/investors.py" show maya-chen                               # one row, every source
 ```
 
-`investors.example.csv` in this folder is the format (the reel's six
+`investors.example.md` in this folder is the format (the reel's six
 investors, all fictional, with `.example` addresses). `rank` takes `--stage
 --sectors --geo --ask --check` the first time, or reads them from
 `seed/config.json` (`startup.stage`, `sector`, `geography`, `raise`).
@@ -171,7 +164,7 @@ ranked.
 ## Example: the reel
 
 Leashly (made up) is raising a $1.5M seed for a US dog-walking marketplace.
-The six investors are fictional too (`investors.example.csv`). `investors.py
+The six investors are fictional too (`investors.example.md`). `investors.py
 rank --stage seed --sectors "pet care; marketplaces; local services;
 consumer" --geo US --ask 1.5M --today 2026-10-26 --write`:
 

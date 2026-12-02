@@ -14,6 +14,8 @@ description: >-
 
 # Build the data room
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Data Room Builder gets the documents in order before an investor asks
 for them, so the answer to "can you send the data room?" is a link the same
 day, not a week of digging. It sets up the standard folders, checks what is

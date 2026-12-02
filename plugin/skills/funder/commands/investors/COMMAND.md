@@ -13,6 +13,8 @@ description: >-
 
 # Find the investors for your idea
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Investor Finder builds the list you will actually email. A good list is
 short and specific: people who invest at your stage, in your space, with a
 check that fits your round, who did a relevant deal recently. Claude does the
@@ -33,7 +35,7 @@ python3 "<this command's folder>/investors.py" show                             
 python3 "<this command's folder>/investors.py" show maya-chen                               # one row, every source
 ```
 
-`investors.example.csv` in this folder is the format (the reel's six
+`investors.example.md` in this folder is the format (the reel's six
 investors, all fictional, with `.example` addresses). `rank` takes `--stage
 --sectors --geo --ask --check` the first time, or reads them from
 `seed/config.json` (`startup.stage`, `sector`, `geography`, `raise`).
@@ -115,7 +117,7 @@ ranked.
 ## Example: the reel
 
 Leashly (made up) is raising a $1.5M seed for a US dog-walking marketplace.
-The six investors are fictional too (`investors.example.csv`). `investors.py
+The six investors are fictional too (`investors.example.md`). `investors.py
 rank --stage seed --sectors "pet care; marketplaces; local services;
 consumer" --geo US --ask 1.5M --today 2026-10-26 --write`:
 

@@ -13,6 +13,8 @@ description: >-
 
 # Size the market
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Market Sizer turns "a huge market" into three numbers an investor can
 check. The total market (TAM) is everyone who could buy, top-down from
 public data. The market you can serve (SAM) is built bottom-up from the

@@ -14,6 +14,8 @@ description: >-
 
 # Find your competitors' weak points
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Competitor Scout finds the gap you can win in. People who already pay a
 rival tell the App Store exactly what is wrong with it, in public, every day.
 This skill reads those reviews in bulk, counts what the angry ones complain

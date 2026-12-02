@@ -10,7 +10,7 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
 2. **Who should I pitch for my raise?**
 3. **Show me what Funder can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.5.0/funder/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.5.1/funder/SKILL.md
 
 **What it sends:** nothing to us. Funder has no server, no account, no analytics and no tracking.
 

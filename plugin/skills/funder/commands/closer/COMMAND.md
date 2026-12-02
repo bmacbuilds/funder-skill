@@ -14,6 +14,8 @@ description: >-
 
 # Reach out to investors
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Closer does the part of a raise that eats the founder's week: one
 personal email per investor, the follow-ups nobody remembers to send, the
 replies sorted, and the call on the calendar. It writes everything; it never

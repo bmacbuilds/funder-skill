@@ -14,6 +14,8 @@ description: >-
 
 # Build the financial model
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
+
 The Financial Modeler turns a handful of assumptions into the 36 months an
 investor will ask about. You say what a walk (or an order, or a seat) costs,
 how much of it you keep, how many customers you win and lose, who you hire
