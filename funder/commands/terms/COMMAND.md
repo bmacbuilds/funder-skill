@@ -47,7 +47,7 @@ Amounts: `500k`, `1.5m`, `$1,500,000`. Percentages: `20` or `20%`. A SAFE:
 | file | what |
 | --- | --- |
 | a term sheet or SAFE as text | for `scan`: paste the PDF's text into a .txt file first |
-| `--cap-table FILE.json` | optional: `{"holders": [{"name", "shares"}], "pool_unissued", "safes": [{"name", "investment", "cap", "discount"}]}`. Options already granted, exercised or not, are a line in `holders` (such as `{"name": "Options granted", "shares": 300000}`); `pool_unissued` is only the part of the pool not yet granted. `safe` and `round` both count the SAFEs it lists (a SAFE also given on the command line is refused), and `safe` shows each holder before and after they convert |
+| `--cap-table FILE.json` | optional: `{"holders": [{"name", "shares"}], "pool_unissued", "safes": [{"name", "investment", "cap", "discount"}]}`. Options already granted, exercised or not, are a line in `holders` (such as `{"name": "Options granted", "shares": 300000}`); `pool_unissued` is only the part of the pool not yet granted. Write it as `seed/terms/cap-table.json` in their working folder, never in a scratch or temporary folder. To show what the new SAFE alone costs, run `safe` a second time with only the earlier SAFEs, and take every "before" figure from that run's table: never work one out by hand. `safe` and `round` both count the SAFEs it lists (a SAFE also given on the command line is refused), and `safe` shows each holder before and after they convert |
 | `seed/terms/safe.json`, `round.json` | with `--write`: every input and every number shown |
 | `seed/terms/scan-<name>.md` | with `--write`: the flags, the excerpts and the questions |
 

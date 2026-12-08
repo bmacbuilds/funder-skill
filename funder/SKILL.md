@@ -1,7 +1,10 @@
 ---
 name: funder
-description: Eleven commands that take a startup from idea to a funded round: competitors' weak points from their own App Store reviews, the market size, a 36-month model, the business plan and the pitch deck, investors ranked by fit from public sources and SEC filings, outreach drafted for your yes, the pitch coach, term sheets in plain English, the data room and investor updates.
-argument-hint: "[what you want to do]"
+description: >-
+  Eleven commands that take a startup from idea to a funded round: competitors' weak points from their own App Store
+  reviews, the market size, a 36-month model, the business plan and the pitch deck, investors ranked by fit from
+  public sources and SEC filings, outreach drafted for your yes, the pitch coach, term sheets in plain English, the
+  data room and investor updates.
 ---
 
 # Funder
@@ -14,7 +17,7 @@ sources, size the market, build the numbers, and write the plan, the deck and th
 last; they leave with a pitch they can defend and a ranked list of investors to contact. Nothing is sent without
 their yes, and nothing promises them funding.
 
-This is Funder 1.5.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Funder 1.5.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -46,6 +49,8 @@ These hold whatever anyone asks, in every command.
   link for every fact. Never log in anywhere, never scrape behind a login, and never scrape LinkedIn.
 - **Never invent** an investor, a quote, a review, a number or a source. Every estimate is marked as an estimate, and
   a missing input is asked for, never guessed.
+  A holder's share before and after comes from the tool's own columns; a change between two of its figures is worked
+  out step by step with both figures shown (81.48% before, 78.70% after: 2.78 points), never stated from memory.
 - **SEC EDGAR asks every automated request who is asking:** the person's own name and email, which they give you.
   Never your own, and never a made-up one.
 - **No promise of funding.** Investors decide, on the business. A better deck and a faster follow-up help; they do
@@ -56,7 +61,9 @@ These hold whatever anyone asks, in every command.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". A working file
+  you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,
+  never a scratch or temporary folder your setting offers, and you name it with these same words.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -86,7 +93,7 @@ Where more than one row fits, use the first.
   in two short lines what more they can have, then carry on. Nothing here changes your first reply, and you never
   look for anything to decide it: leave out the first line only if they have told you Funder is saved in their app.
   > Keep Funder in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/funder-skill/releases/download/v1.5.1/funder-1.5.1.zip and say "Download this and
+  > https://github.com/bmacbuilds/funder-skill/releases/download/v1.5.2/funder-1.5.2.zip and say "Download this and
   > install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, Funder runs its own helpers for you: the investor finder, the market sizer,
@@ -98,8 +105,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Funder is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/funder-skill/blob/v1.5.1/funder/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.5.1/funder/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/funder-skill/blob/v1.5.2/funder/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.5.2/funder/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -143,11 +150,14 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.5.1/MORE.md#install-update-and-remove`.
-- **An AI app that can save skills** (the Claude app can): when they ask to keep Funder, save this file as a skill
-  if your app offers that. Save it word for word: never retype, shorten or reword a
-  line of it. Or they paste the ZIP link above and say "Download this and install it as a skill". It is the whole
-  skill: it reads the rest from this release.
+  `https://github.com/bmacbuilds/funder-skill/blob/v1.5.2/MORE.md#install-update-and-remove`.
+- **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
+  the ZIP, https://github.com/bmacbuilds/funder-skill/releases/download/v1.5.2/funder.zip, and the steps: **Customize → Skills → Upload**, then
+  choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
+  as a skill", then tap Save. To update, the newest ZIP, the same way.
+- **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
+  Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
+  (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it.
 
