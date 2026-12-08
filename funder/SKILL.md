@@ -1,7 +1,7 @@
 ---
 name: funder
 description: >-
-  Eleven commands that take a startup from idea to a funded round: competitors' weak points from their own App Store
+  Twelve commands that take a startup from idea to a funded round: today's investor round on one page, competitors' weak points from their own App Store
   reviews, the market size, a 36-month model, the business plan and the pitch deck, investors ranked by fit from
   public sources and SEC filings, outreach drafted for your yes, the pitch coach, term sheets in plain English, the
   data room and investor updates.
@@ -17,7 +17,7 @@ sources, size the market, build the numbers, and write the plan, the deck and th
 last; they leave with a pitch they can defend and a ranked list of investors to contact. Nothing is sent without
 their yes, and nothing promises them funding.
 
-This is Funder 1.5.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Funder 1.6.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -57,13 +57,20 @@ These hold whatever anyone asks, in every command.
   not guarantee a check.
 - **Never give legal or investment advice.** `/funder-terms` explains clauses and does the dilution math; a startup
   lawyer reads anything before it is signed. The model and the market size are only as good as their assumptions.
-- **One question at a time.** Each message asks one thing, with choices where there are some.
+- **One question at a time.** Each message asks one thing, with choices where there are some. An offer of a next
+  step is that one question: never a second ask beside it ("If so, what pre-money?", "Give me the raise"). Ask
+  it as a yes or no ("Want me to show what these convert into at a priced round?") and ask for the numbers it
+  needs only after their yes.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". A working file
+  them if your app offers it, or copy the text: I can show any of them here in full." Word for word, the folder
+  inside it, each time: "These are", never "These files are", and never split. A message that names a file or
+  folder you made carries that sentence: "Both are in `seed/outreach/`" with nothing more is not enough. If you cannot tell which
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". One of the
+  two, never both, and nothing added inside the sentence. A working file
   you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,
-  never a scratch or temporary folder your setting offers, and you name it with these same words.
+  never a scratch or temporary folder your setting offers, even one your app tells you to use for temporary files,
+  and you name it with these same words.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -93,7 +100,7 @@ Where more than one row fits, use the first.
   in two short lines what more they can have, then carry on. Nothing here changes your first reply, and you never
   look for anything to decide it: leave out the first line only if they have told you Funder is saved in their app.
   > Keep Funder in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/funder-skill/releases/download/v1.5.2/funder-1.5.2.zip and say "Download this and
+  > https://github.com/bmacbuilds/funder-skill/releases/download/v1.6.0/funder-1.6.0.zip and say "Download this and
   > install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, Funder runs its own helpers for you: the investor finder, the market sizer,
@@ -105,8 +112,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Funder is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/funder-skill/blob/v1.5.2/funder/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.5.2/funder/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/funder-skill/blob/v1.6.0/funder/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.0/funder/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -117,6 +124,7 @@ Each command's full instructions are one file. Read the file for the command the
 <!-- commands:start (written by scripts/sync.py) -->
 | Command | They ask for | Its instructions |
 | --- | --- | --- |
+| `/funder-today` | Today's investor round | `${CLAUDE_SKILL_DIR}/commands/today/COMMAND.md` |
 | `/funder-scout` | Find my competitors' weak points | `${CLAUDE_SKILL_DIR}/commands/scout/COMMAND.md` |
 | `/funder-investors` | Find investors for my startup | `${CLAUDE_SKILL_DIR}/commands/investors/COMMAND.md` |
 | `/funder-plan` | Write my business plan | `${CLAUDE_SKILL_DIR}/commands/plan/COMMAND.md` |
@@ -150,9 +158,9 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.5.2/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/funder-skill/blob/v1.6.0/MORE.md#install-update-and-remove`.
 - **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
-  the ZIP, https://github.com/bmacbuilds/funder-skill/releases/download/v1.5.2/funder.zip, and the steps: **Customize → Skills → Upload**, then
+  the ZIP, https://github.com/bmacbuilds/funder-skill/releases/download/v1.6.0/funder.zip, and the steps: **Customize → Skills → Upload**, then
   choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
   as a skill", then tap Save. To update, the newest ZIP, the same way.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →

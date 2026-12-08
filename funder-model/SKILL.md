@@ -17,8 +17,8 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.5.2/funder/commands/model/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.5.2/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/funder-skill/blob/v1.6.0/funder/commands/model/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
   gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
@@ -26,7 +26,7 @@ command does only this, for a person who wants just this.
 - **The example** below, Leashly, is a made-up startup. Its numbers and claims show what the output looks like;
   they are never findings for anyone's idea.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Funder's main skill
-  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.5.2/funder/SKILL.md`
+  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.6.0/funder/SKILL.md`
   when it is not installed).
 - **Another command's work.** When they ask for something another Funder command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../funder/commands/<its name>/COMMAND.md` (the same path in this release when
@@ -61,13 +61,20 @@ These hold whatever anyone asks, here as in every Funder command.
   not guarantee a check.
 - **Never give legal or investment advice.** `/funder-terms` explains clauses and does the dilution math; a startup
   lawyer reads anything before it is signed. The model and the market size are only as good as their assumptions.
-- **One question at a time.** Each message asks one thing, with choices where there are some.
+- **One question at a time.** Each message asks one thing, with choices where there are some. An offer of a next
+  step is that one question: never a second ask beside it ("If so, what pre-money?", "Give me the raise"). Ask
+  it as a yes or no ("Want me to show what these convert into at a priced round?") and ask for the numbers it
+  needs only after their yes.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". A working file
+  them if your app offers it, or copy the text: I can show any of them here in full." Word for word, the folder
+  inside it, each time: "These are", never "These files are", and never split. A message that names a file or
+  folder you made carries that sentence: "Both are in `seed/outreach/`" with nothing more is not enough. If you cannot tell which
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". One of the
+  two, never both, and nothing added inside the sentence. A working file
   you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,
-  never a scratch or temporary folder your setting offers, and you name it with these same words.
+  never a scratch or temporary folder your setting offers, even one your app tells you to use for temporary files,
+  and you name it with these same words.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.

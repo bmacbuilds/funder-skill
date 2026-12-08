@@ -54,13 +54,20 @@ These hold whatever anyone asks, here as in every Funder command.
   not guarantee a check.
 - **Never give legal or investment advice.** `/funder-terms` explains clauses and does the dilution math; a startup
   lawyer reads anything before it is signed. The model and the market size are only as good as their assumptions.
-- **One question at a time.** Each message asks one thing, with choices where there are some.
+- **One question at a time.** Each message asks one thing, with choices where there are some. An offer of a next
+  step is that one question: never a second ask beside it ("If so, what pre-money?", "Give me the raise"). Ask
+  it as a yes or no ("Want me to show what these convert into at a priced round?") and ask for the numbers it
+  needs only after their yes.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". A working file
+  them if your app offers it, or copy the text: I can show any of them here in full." Word for word, the folder
+  inside it, each time: "These are", never "These files are", and never split. A message that names a file or
+  folder you made carries that sentence: "Both are in `seed/outreach/`" with nothing more is not enough. If you cannot tell which
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". One of the
+  two, never both, and nothing added inside the sentence. A working file
   you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,
-  never a scratch or temporary folder your setting offers, and you name it with these same words.
+  never a scratch or temporary folder your setting offers, even one your app tells you to use for temporary files,
+  and you name it with these same words.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -166,7 +173,8 @@ mail-merge tool, no SMTP, no third-party sender.
    a reply goes in its thread with `reply` and the `thread_id`. Each call
    raises Claude's "Allow once / Deny" card: the second check.
 4. After each send: `closer.py log --id <id> --event sent --thread-id <id from
-   Gmail>`. Denied on the card: `log --id <id> --event denied` (back to
+   Gmail>`. The thread id only as Gmail returned it; with no Gmail connector, leave
+   `--thread-id` out, never a made-up one. Denied on the card: `log --id <id> --event denied` (back to
    drafted, it needs a new yes). Stop the loop if anything looks wrong.
 5. Never from a scheduled or background task. A schedule may run `due`,
    `followup --due` and read replies; sending always waits for the user.

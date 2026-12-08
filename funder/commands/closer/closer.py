@@ -991,7 +991,7 @@ def cmd_approve(a):
     print("Now send each one through the user's own Gmail connector, one tool call per email. A follow-up or a "
           "reply goes into its thread_id. Claude's card asks Allow once or Deny every time:")
     print(json.dumps(rows, indent=2, ensure_ascii=False))
-    print("After each send: closer.py log --id <id> --event sent --thread-id <the Gmail thread id>.")
+    print("After each send: closer.py log --id <id> --event sent --thread-id <the Gmail thread id> (no Gmail connector: leave --thread-id out).")
     print("If one is denied on the card: closer.py log --id <id> --event denied (it goes back to drafted).")
     return 0
 

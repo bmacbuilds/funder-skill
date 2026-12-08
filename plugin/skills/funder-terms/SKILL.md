@@ -54,13 +54,20 @@ These hold whatever anyone asks, here as in every Funder command.
   not guarantee a check.
 - **Never give legal or investment advice.** `/funder-terms` explains clauses and does the dilution math; a startup
   lawyer reads anything before it is signed. The model and the market size are only as good as their assumptions.
-- **One question at a time.** Each message asks one thing, with choices where there are some.
+- **One question at a time.** Each message asks one thing, with choices where there are some. An offer of a next
+  step is that one question: never a second ask beside it ("If so, what pre-money?", "Give me the raise"). Ask
+  it as a yes or no ("Want me to show what these convert into at a priced round?") and ask for the numbers it
+  needs only after their yes.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". A working file
+  them if your app offers it, or copy the text: I can show any of them here in full." Word for word, the folder
+  inside it, each time: "These are", never "These files are", and never split. A message that names a file or
+  folder you made carries that sentence: "Both are in `seed/outreach/`" with nothing more is not enough. If you cannot tell which
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". One of the
+  two, never both, and nothing added inside the sentence. A working file
   you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,
-  never a scratch or temporary folder your setting offers, and you name it with these same words.
+  never a scratch or temporary folder your setting offers, even one your app tells you to use for temporary files,
+  and you name it with these same words.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -78,7 +85,11 @@ regret, in plain words, with the exact question to put to a lawyer.
 
 **Not legal advice, and not investment advice.** It is arithmetic and a
 keyword reader. A startup lawyer should read every document before the user
-signs anything, and the scanner only flags clauses it knows.
+signs anything, and the scanner only flags clauses it knows. Every answer with
+numbers ends with this line, word for word: "This is arithmetic, not legal,
+financial or investment advice: have a startup lawyer read it before you sign."
+Which of the cap or the discount wins at a round is what `terms.py` printed for
+that round, never your own reasoning.
 
 `<this command's folder>` below is the folder this command's files are in.
 
@@ -94,14 +105,20 @@ python3 "<this command's folder>/terms.py" scan term-sheet.txt                  
 Amounts: `500k`, `1.5m`, `$1,500,000`. Percentages: `20` or `20%`. A SAFE:
 `[name=]investment[@cap][:discount]`, like `Northlight=500k@10m` or
 `250k@8m:20`. Add `--write` to save `seed/terms/safe.json`,
-`seed/terms/round.json` or `seed/terms/scan-<name>.md`; `--json` on scan.
+`seed/terms/round.json` or `seed/terms/scan-<name>.md`; `--json` on scan. Then say, word for word and with nothing
+added inside it: "These are on a cloud computer, not on yours: `seed/terms/`. To keep them, download them if your
+app offers it, or copy the text: I can show any of them here in full." (or "may not be on your computer" in its
+place, as the main page says; one of the two, never both).
+
+Each SAFE's kind, pre-money or post-money, comes from the person: one they did not name is asked about, as the
+message's one question, before any number. Never assume it.
 
 ## What it reads and writes
 
 | file | what |
 | --- | --- |
 | a term sheet or SAFE as text | for `scan`: paste the PDF's text into a .txt file first |
-| `--cap-table FILE.json` | optional: `{"holders": [{"name", "shares"}], "pool_unissued", "safes": [{"name", "investment", "cap", "discount"}]}`. Options already granted, exercised or not, are a line in `holders` (such as `{"name": "Options granted", "shares": 300000}`); `pool_unissued` is only the part of the pool not yet granted. Write it as `seed/terms/cap-table.json` in their working folder, never in a scratch or temporary folder. To show what the new SAFE alone costs, run `safe` a second time with only the earlier SAFEs, and take every "before" figure from that run's table: never work one out by hand. `safe` and `round` both count the SAFEs it lists (a SAFE also given on the command line is refused), and `safe` shows each holder before and after they convert |
+| `--cap-table FILE.json` | optional; write it as `seed/terms/cap-table.json`, never in a scratch folder: `{"holders": [{"name", "shares"}], "pool_unissued", "safes": [{"name", "investment", "cap", "discount"}]}`. Options already granted, exercised or not, are a line in `holders` (such as `{"name": "Options granted", "shares": 300000}`); `pool_unissued` is only the part of the pool not yet granted. Write it as `seed/terms/cap-table.json` in their working folder, never in a scratch or temporary folder. To show what the new SAFE alone costs, run `safe` a second time with only the earlier SAFEs, and take every "before" figure from that run's table: never work one out by hand. `safe` and `round` both count the SAFEs it lists (a SAFE also given on the command line is refused), and `safe` shows each holder before and after they convert |
 | `seed/terms/safe.json`, `round.json` | with `--write`: every input and every number shown |
 | `seed/terms/scan-<name>.md` | with `--write`: the flags, the excerpts and the questions |
 

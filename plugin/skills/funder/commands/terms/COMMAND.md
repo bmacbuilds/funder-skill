@@ -26,7 +26,11 @@ regret, in plain words, with the exact question to put to a lawyer.
 
 **Not legal advice, and not investment advice.** It is arithmetic and a
 keyword reader. A startup lawyer should read every document before the user
-signs anything, and the scanner only flags clauses it knows.
+signs anything, and the scanner only flags clauses it knows. Every answer with
+numbers ends with this line, word for word: "This is arithmetic, not legal,
+financial or investment advice: have a startup lawyer read it before you sign."
+Which of the cap or the discount wins at a round is what `terms.py` printed for
+that round, never your own reasoning.
 
 `<this command's folder>` below is the folder this command's files are in.
 
@@ -42,14 +46,20 @@ python3 "<this command's folder>/terms.py" scan term-sheet.txt                  
 Amounts: `500k`, `1.5m`, `$1,500,000`. Percentages: `20` or `20%`. A SAFE:
 `[name=]investment[@cap][:discount]`, like `Northlight=500k@10m` or
 `250k@8m:20`. Add `--write` to save `seed/terms/safe.json`,
-`seed/terms/round.json` or `seed/terms/scan-<name>.md`; `--json` on scan.
+`seed/terms/round.json` or `seed/terms/scan-<name>.md`; `--json` on scan. Then say, word for word and with nothing
+added inside it: "These are on a cloud computer, not on yours: `seed/terms/`. To keep them, download them if your
+app offers it, or copy the text: I can show any of them here in full." (or "may not be on your computer" in its
+place, as the main page says; one of the two, never both).
+
+Each SAFE's kind, pre-money or post-money, comes from the person: one they did not name is asked about, as the
+message's one question, before any number. Never assume it.
 
 ## What it reads and writes
 
 | file | what |
 | --- | --- |
 | a term sheet or SAFE as text | for `scan`: paste the PDF's text into a .txt file first |
-| `--cap-table FILE.json` | optional: `{"holders": [{"name", "shares"}], "pool_unissued", "safes": [{"name", "investment", "cap", "discount"}]}`. Options already granted, exercised or not, are a line in `holders` (such as `{"name": "Options granted", "shares": 300000}`); `pool_unissued` is only the part of the pool not yet granted. Write it as `seed/terms/cap-table.json` in their working folder, never in a scratch or temporary folder. To show what the new SAFE alone costs, run `safe` a second time with only the earlier SAFEs, and take every "before" figure from that run's table: never work one out by hand. `safe` and `round` both count the SAFEs it lists (a SAFE also given on the command line is refused), and `safe` shows each holder before and after they convert |
+| `--cap-table FILE.json` | optional; write it as `seed/terms/cap-table.json`, never in a scratch folder: `{"holders": [{"name", "shares"}], "pool_unissued", "safes": [{"name", "investment", "cap", "discount"}]}`. Options already granted, exercised or not, are a line in `holders` (such as `{"name": "Options granted", "shares": 300000}`); `pool_unissued` is only the part of the pool not yet granted. Write it as `seed/terms/cap-table.json` in their working folder, never in a scratch or temporary folder. To show what the new SAFE alone costs, run `safe` a second time with only the earlier SAFEs, and take every "before" figure from that run's table: never work one out by hand. `safe` and `round` both count the SAFEs it lists (a SAFE also given on the command line is refused), and `safe` shows each holder before and after they convert |
 | `seed/terms/safe.json`, `round.json` | with `--write`: every input and every number shown |
 | `seed/terms/scan-<name>.md` | with `--write`: the flags, the excerpts and the questions |
 

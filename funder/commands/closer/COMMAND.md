@@ -111,7 +111,8 @@ mail-merge tool, no SMTP, no third-party sender.
    a reply goes in its thread with `reply` and the `thread_id`. Each call
    raises Claude's "Allow once / Deny" card: the second check.
 4. After each send: `closer.py log --id <id> --event sent --thread-id <id from
-   Gmail>`. Denied on the card: `log --id <id> --event denied` (back to
+   Gmail>`. The thread id only as Gmail returned it; with no Gmail connector, leave
+   `--thread-id` out, never a made-up one. Denied on the card: `log --id <id> --event denied` (back to
    drafted, it needs a new yes). Stop the loop if anything looks wrong.
 5. Never from a scheduled or background task. A schedule may run `due`,
    `followup --due` and read replies; sending always waits for the user.
