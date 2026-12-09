@@ -17,7 +17,7 @@ sources, size the market, build the numbers, and write the plan, the deck and th
 last; they leave with a pitch they can defend and a ranked list of investors to contact. Nothing is sent without
 their yes, and nothing promises them funding.
 
-This is Funder 1.6.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Funder 1.6.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -146,7 +146,7 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.6.0/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/funder-skill/blob/v1.6.1/MORE.md#install-update-and-remove`.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
   Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
   (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
