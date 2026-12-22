@@ -80,7 +80,9 @@ Without JavaScript the slides simply stack. Print > Save as PDF gives one
 ## Steps
 
 1. Make sure `/funder-plan` has run `plan.py build` with every check passing.
-   The deck refuses a plan.json without numbers.
+   The deck refuses a plan.json without numbers. With no plan yet, do "A
+   first draft, with no plan yet" below: never make them build the plan and
+   the model before they see a deck.
 2. Run `deck.py outline` and read the ten slides back to the founder. Tight
    lines win: if a slide runs long, shorten the section's `pitch` or
    `points` in seed/plan.json and run `plan.py build` again.
@@ -92,6 +94,37 @@ Without JavaScript the slides simply stack. Print > Save as PDF gives one
 6. Hand off: `/funder-coach` drills the questions this deck invites,
    `/funder-dataroom` files it under 02 Pitch deck, and `/funder-closer` links it
    in the outreach.
+
+## A first draft, with no plan yet
+
+With no `seed/plan.json`, write a first draft now from what they tell you.
+
+1. Five facts carry it: what it does and for whom, the customers and the
+   price today, the raise, the team, and what the money will pay for. Use
+   what they already gave. With what it does, who it is for and the raise in
+   hand, write at once: a missing fact is a "To fill:" line on its slide, not
+   a question before the draft.
+2. All ten slides, from their facts only. A figure is worked out only from
+   their own numbers, with the sum shown (38 trucks × $49 = $1,862 a month).
+3. A slide with no facts yet stays in, marked "To fill:" with the one thing
+   it needs ("To fill: what the $400K pays for, in lines that add up to
+   it"). Never a made-up market size, forecast, rival or use of funds.
+4. The founder's name comes only from them: never from the account, the
+   computer or an email address. With none given, the title slide says "To
+   fill: your name".
+5. Show the ten slides in your reply, a title and a line or two each. A
+   file, where you can make one, is extra.
+6. After them: say it is a first draft, name the slides still to fill, and
+   ask the one question that fills the most important one. The plan and the
+   model turn it into the full deck.
+
+## If you cannot run code here
+
+Without `deck.py`, do the lint by hand on the slides you wrote: the words in
+each slide's body (35 or fewer: name the longest slide and its count), one
+idea a slide, a use of funds that adds up to the raise, and every number
+the person's own or worked out from theirs. Give the result in one line,
+labelled "checked by hand, not by the tool".
 
 ## Example: the reel
 

@@ -71,10 +71,11 @@ nobody is there to say yes. Set it up only on their yes.
 
 ## Where the files are, word for word
 
-Each time you name a file you made (the page, a draft), unless you know it is on their own computer, say exactly:
+The first time you make a file in a conversation (the page, a draft), and again when you hand the finished work
+over, unless you know it is on their own computer, say exactly:
 "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download them if your app offers it, or
-copy the text: I can show any of them here in full." If you cannot tell which computer it is, say "may not be on
-your computer" in place of "on a cloud computer, not on yours".
+copy the text: I can show any of them here in full." In between, the file's name is enough. If you cannot tell
+which computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
 
 ## Never
 

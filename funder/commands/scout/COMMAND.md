@@ -68,6 +68,10 @@ FILE` (your own themes), `--country gb`, `--dir`, `--json`, `--today`,
 
 ## Steps
 
+Where `scout.py` cannot run, do "If you cannot run code here" below, and with
+no web search either, "With no web search": the person still leaves with
+something to use.
+
 1. Ask for the idea in a few words, the way a customer would search for it.
    Run `scout.py find "<words>"` and pick the two to four real rivals (the
    most ratings, the same job). Confirm the list with the user.
@@ -88,6 +92,42 @@ FILE` (your own themes), `--country gb`, `--dir`, `--json`, `--today`,
 7. Hand off to `/funder-market` to size the market, then `/funder-model` and
    `/funder-plan`, which pull `seed/competitors.json` into the Competition
    section. `/funder-coach` turns it into the questions investors will ask.
+
+## If you cannot run code here
+
+`scout.py` does the reading and the counting. Without it the person still
+leaves with each rival's weak point, or with the fastest way to get it.
+
+- **With web search:** for each rival search "<rival> reviews complaints"
+  and "<rival> App Store reviews", and for business software "<rival> G2
+  reviews" and "<rival> Capterra reviews" too. Read what the results show.
+  Per rival, in a short list: the two or three complaints that repeat, each
+  with the link you read it on, and the price from the rival's own pricing
+  page with its link, or "price not found". Label it "from search results,
+  not counted": never "N of M", and never a rating you did not read. Then
+  the gap in one line.
+- **With pasted reviews or screenshots:** count by hand. Go through the
+  themes (fees and pricing, cancellations and no-shows, support, bugs, trust
+  and safety, payments and refunds, availability) and show "N of M pasted
+  reviews mention X" for each one you find. Label it "checked by hand, not by
+  the tool".
+
+## With no web search
+
+No web tools, or every search fails, and no reviews pasted: say nothing about
+a rival from memory. No weak point, strength, feature, price, positioning or
+other rival, and none as a "hypothesis" or a thing "to investigate": a guess
+about a company is not a finding. The whole reply is these three things, in
+under 150 words, with no table and no headings:
+
+1. One line: "I can't read reviews here, so I won't guess what is wrong with
+   <the rivals they named>."
+2. The two-minute way to get them: "On each one's App Store page, open
+   Ratings and Reviews, sort by Most Critical, and paste or screenshot the
+   first 15 or so."
+3. One question, two choices: "Which is quicker for you? 1. Paste one
+   rival's low reviews. 2. Tell me what your own customers said about the
+   tool they left." Their customers' words are evidence too, marked as theirs.
 
 ## Example: the reel
 

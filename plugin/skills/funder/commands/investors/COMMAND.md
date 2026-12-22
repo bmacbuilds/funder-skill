@@ -91,28 +91,75 @@ ranked.
 
 ## Steps
 
-1. Make sure `seed/config.json` has the startup's stage, sector, geography
-   and raise (from `/funder-plan`), and a real `sec_user_agent`: ask them for
-   their own name and email for it before any search, never your own and
-   never a made-up one. Reach EDGAR only through `investors.py formd`.
-2. Run `investors.py formd --q "<a word in your space>" --since <18 months
-   ago>`. Read who raised and how much: it is your comparable set, and the
-   press coverage of those rounds names the investors who led them.
-3. Research on the open web, with their yes and your AI app's own web tools,
-   from those leads and from searches like "seed investors <your space>",
-   "<firm> portfolio <space>". With no web tools, ask them to paste what they
-   have found instead. For each investor,
-   write a row with the facts and the URLs you read. Write the
-   `personal_line` from something real they did or wrote, with its source.
-4. Save the rows as CSV and run `investors.py import FILE.csv`. Fix every
+1. Get the startup's stage, sector, geography and raise: from
+   `seed/config.json` (from `/funder-plan`) or from what they tell you. A
+   stage they did not name is worked out and said ("I'll treat this as
+   pre-seed unless you say otherwise"). Do not ask for a name or an email yet.
+2. Research on the open web with your AI app's own web tools. Their request
+   is the yes: say in one line what you will read, then read it. Search like
+   "seed investors <your space>", "<firm> portfolio <space>", "angel
+   investors <their city>". For each investor, write a row with the facts
+   and the URLs you read. Write the `personal_line` from something real they
+   did or wrote, with its source. With no web tools, or when the searches
+   fail, do "With no web search" below.
+3. Save the rows as CSV and run `investors.py import FILE.csv`. Fix every
    refusal (a missing source, a phone number) by fixing the research.
-5. Run `investors.py rank --write` (with `--stage --sectors --geo --ask` the
+4. Run `investors.py rank --write` (with `--stage --sectors --geo --ask` the
    first time if the config is empty). Read the top ten with their reasons
    and check each fact you will quote.
-6. Show the user the ranked list with fits, reasons and links, and ask which
-   ones to approach.
+5. Show the user the ranked list: the fit, its reasons and the links, and for
+   each one **how they take pitches** when their own site says (a form, an
+   email address, an application, a fee), with its link. Close with **Be
+   ready for this:** the one hard question the research invites (a funded
+   rival, a check too big for the round), with its link. In a chat, a short
+   list of the best five or six, not a table. Then ask which ones to approach.
+6. **SEC filings come after the first list, never before it,** and only where
+   `investors.py formd` can run. Offer it once the list is shown: "Want me
+   to add who raised in your space from SEC filings? The SEC asks who is
+   asking, so it needs your name and email." On their yes, save their own
+   name and email as `sec_user_agent` (never yours, never a made-up one) and
+   run `investors.py formd --q "<a word in your space>" --since <18 months
+   ago>`. Who raised and how much is the comparable set, and the press
+   coverage of those rounds names the investors who led them: add those
+   rows and rank again. Reach EDGAR only through `investors.py formd`.
 7. Hand off to `/funder-closer`, which drafts one email per approved investor
    from `seed/investors.json` and sends nothing without the user's yes.
+
+## With no web search
+
+No web tools, or every search fails: name no investor, firm, check size, score
+or website. A remembered name may be wrong, closed or out of date, and they
+would pitch it. Not as a "preliminary" or "unverified" list either. Give
+these four things and nothing else, in under 150 words, as short lines with
+no table: no types of investor to chase, no round structure, no pitch.
+
+1. One line: "I can't search the web here, so I won't name investors from
+   memory."
+2. **Who fits you,** worked out only from what they gave: the stage, the
+   check to look for (5% to 50% of the raise: $20K to $200K for a $400K
+   round), the sectors in their own words, and the place.
+3. **Three searches to run,** written out with their words in them ("angel
+   investors <their city>", "pre-seed investors <their space>", "<a rival
+   they named> seed round investors").
+4. One question: "Paste an investor's page, or name the ones you have found,
+   and I'll check each against the six fit points. Which do you have?"
+
+An investor they name is theirs to name. Check it only against what they
+paste or tell you, and add nothing about it from memory: no focus, no check
+size, no address, no link. An email to it is written from their own facts,
+with a marked blank where the personal line goes ("[one line on why them,
+from their own site]") and the opt-out line at the end ("Not a fit? Reply
+'no' and I won't follow up.").
+
+## If you cannot run code here
+
+Without `investors.py`, do the fit check by hand, only on rows you read on
+the web or the person pasted. For each investor take the six parts of "How
+fit works" and say which fit, which do not and which you could not find, each
+fact with its link. Show the count and order the list by it: "fits 4 of 6:
+stage, sectors, check, place". Label the list "checked by hand, not by the
+tool". Never show a 0 to 100 fit: only `investors.py rank` produces that
+number.
 
 ## Example: the reel
 

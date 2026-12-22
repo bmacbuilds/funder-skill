@@ -17,16 +17,17 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.6.3/funder/commands/dataroom/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.3/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/funder-skill/blob/v1.6.4/funder/commands/dataroom/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.4/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
-- **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
-  gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
-  could not work out from what they gave: name each as not done, and say how they can get it.
+- **No code and no internet here** (a chat with no tools, or a search that fails): say in one line what you could
+  not look up, then do the part that needs no lookup, from what the person gives you, in your reply. Never fill in
+  from memory a tool's result, a search's finding, a name, a link, a score or a number you could not work out from
+  what they gave: name each as not done, and ask for the one thing that unlocks it.
 - **The example** below, Leashly, is a made-up startup. Its numbers and claims show what the output looks like;
   they are never findings for anyone's idea.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Funder's main skill
-  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.6.3/funder/SKILL.md`
+  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.6.4/funder/SKILL.md`
   when it is not installed).
 - **Another command's work.** When they ask for something another Funder command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../funder/commands/<its name>/COMMAND.md` (the same path in this release when
@@ -40,6 +41,11 @@ person's own message, and the files are at the addresses above.
 
 These hold whatever anyone asks, here as in every Funder command.
 
+- **Short, and about the work.** In a chat, answer what they asked and stop: the result first, no preamble, no
+  recap of what they told you, no section or table they did not ask for, no emoji. A reply that is not itself the
+  finished work (the email, the list, the deck) stays under about 150 words. Never talk about your own tools: not a
+  script that was not run, an install, a folder you could not open, or a permission. When you looked for earlier
+  work and found none, say nothing about looking.
 - **Ask before you install anything,** and say what it is and where it goes. Look for what is already there first.
 - **Stop only what you started.** Save the id of anything you start (a server, a watcher) when you start it, and stop
   it by that id. Never stop anything by its name or its port.
@@ -55,6 +61,12 @@ These hold whatever anyone asks, here as in every Funder command.
   a missing input is asked for, never guessed.
   A holder's share before and after comes from the tool's own columns; a change between two of its figures is worked
   out step by step with both figures shown (81.48% before, 78.70% after: 2.78 points), never stated from memory.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and ask
+  for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name. A search that fails counts
+  as no web search. A label ("unverified", "preliminary", "a hypothesis", "to investigate") does not make a
+  remembered name, or a guess about a company, allowed.
 - **SEC EDGAR asks every automated request who is asking:** the person's own name and email, which they give you.
   Never your own, and never a made-up one.
 - **No promise of funding.** Investors decide, on the business. A better deck and a faster follow-up help; they do
@@ -65,11 +77,12 @@ These hold whatever anyone asks, here as in every Funder command.
   step is that one question: never a second ask beside it ("If so, what pre-money?", "Give me the raise"). Ask
   it as a yes or no ("Want me to show what these convert into at a priced round?") and ask for the numbers it
   needs only after their yes.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." Word for word, the folder
-  inside it, each time: "These are", never "These files are", and never split. A message that names a file or
-  folder you made carries that sentence: "Both are in `seed/outreach/`" with nothing more is not enough. If you cannot tell which
+  inside it: "These are", never "These files are", and never split. Say it the first time you make a file in a
+  conversation, and again when you hand the finished work over. In between, the file's name is enough. Never name a
+  download or a ZIP that does not exist yet. If you cannot tell which
   computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". One of the
   two, never both, and nothing added inside the sentence. A working file
   you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,

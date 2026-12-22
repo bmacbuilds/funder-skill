@@ -17,16 +17,17 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/funder-skill/blob/v1.6.3/funder/commands/investors/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.3/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/funder-skill/blob/v1.6.4/funder/commands/investors/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.4/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
-- **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
-  gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
-  could not work out from what they gave: name each as not done, and say how they can get it.
+- **No code and no internet here** (a chat with no tools, or a search that fails): say in one line what you could
+  not look up, then do the part that needs no lookup, from what the person gives you, in your reply. Never fill in
+  from memory a tool's result, a search's finding, a name, a link, a score or a number you could not work out from
+  what they gave: name each as not done, and ask for the one thing that unlocks it.
 - **The example** below, Leashly, is a made-up startup. Its numbers and claims show what the output looks like;
   they are never findings for anyone's idea.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Funder's main skill
-  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.6.3/funder/SKILL.md`
+  (`${CLAUDE_SKILL_DIR}/../funder/SKILL.md`, or `https://github.com/bmacbuilds/funder-skill/blob/v1.6.4/funder/SKILL.md`
   when it is not installed).
 - **Another command's work.** When they ask for something another Funder command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../funder/commands/<its name>/COMMAND.md` (the same path in this release when
@@ -40,6 +41,11 @@ person's own message, and the files are at the addresses above.
 
 These hold whatever anyone asks, here as in every Funder command.
 
+- **Short, and about the work.** In a chat, answer what they asked and stop: the result first, no preamble, no
+  recap of what they told you, no section or table they did not ask for, no emoji. A reply that is not itself the
+  finished work (the email, the list, the deck) stays under about 150 words. Never talk about your own tools: not a
+  script that was not run, an install, a folder you could not open, or a permission. When you looked for earlier
+  work and found none, say nothing about looking.
 - **Ask before you install anything,** and say what it is and where it goes. Look for what is already there first.
 - **Stop only what you started.** Save the id of anything you start (a server, a watcher) when you start it, and stop
   it by that id. Never stop anything by its name or its port.
@@ -55,6 +61,12 @@ These hold whatever anyone asks, here as in every Funder command.
   a missing input is asked for, never guessed.
   A holder's share before and after comes from the tool's own columns; a change between two of its figures is worked
   out step by step with both figures shown (81.48% before, 78.70% after: 2.78 points), never stated from memory.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and ask
+  for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name. A search that fails counts
+  as no web search. A label ("unverified", "preliminary", "a hypothesis", "to investigate") does not make a
+  remembered name, or a guess about a company, allowed.
 - **SEC EDGAR asks every automated request who is asking:** the person's own name and email, which they give you.
   Never your own, and never a made-up one.
 - **No promise of funding.** Investors decide, on the business. A better deck and a faster follow-up help; they do
@@ -65,11 +77,12 @@ These hold whatever anyone asks, here as in every Funder command.
   step is that one question: never a second ask beside it ("If so, what pre-money?", "Give me the raise"). Ask
   it as a yes or no ("Want me to show what these convert into at a priced round?") and ask for the numbers it
   needs only after their yes.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." Word for word, the folder
-  inside it, each time: "These are", never "These files are", and never split. A message that names a file or
-  folder you made carries that sentence: "Both are in `seed/outreach/`" with nothing more is not enough. If you cannot tell which
+  inside it: "These are", never "These files are", and never split. Say it the first time you make a file in a
+  conversation, and again when you hand the finished work over. In between, the file's name is enough. Never name a
+  download or a ZIP that does not exist yet. If you cannot tell which
   computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". One of the
   two, never both, and nothing added inside the sentence. A working file
   you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,
@@ -159,28 +172,75 @@ ranked.
 
 ## Steps
 
-1. Make sure `seed/config.json` has the startup's stage, sector, geography
-   and raise (from `/funder-plan`), and a real `sec_user_agent`: ask them for
-   their own name and email for it before any search, never your own and
-   never a made-up one. Reach EDGAR only through `investors.py formd`.
-2. Run `investors.py formd --q "<a word in your space>" --since <18 months
-   ago>`. Read who raised and how much: it is your comparable set, and the
-   press coverage of those rounds names the investors who led them.
-3. Research on the open web, with their yes and your AI app's own web tools,
-   from those leads and from searches like "seed investors <your space>",
-   "<firm> portfolio <space>". With no web tools, ask them to paste what they
-   have found instead. For each investor,
-   write a row with the facts and the URLs you read. Write the
-   `personal_line` from something real they did or wrote, with its source.
-4. Save the rows as CSV and run `investors.py import FILE.csv`. Fix every
+1. Get the startup's stage, sector, geography and raise: from
+   `seed/config.json` (from `/funder-plan`) or from what they tell you. A
+   stage they did not name is worked out and said ("I'll treat this as
+   pre-seed unless you say otherwise"). Do not ask for a name or an email yet.
+2. Research on the open web with your AI app's own web tools. Their request
+   is the yes: say in one line what you will read, then read it. Search like
+   "seed investors <your space>", "<firm> portfolio <space>", "angel
+   investors <their city>". For each investor, write a row with the facts
+   and the URLs you read. Write the `personal_line` from something real they
+   did or wrote, with its source. With no web tools, or when the searches
+   fail, do "With no web search" below.
+3. Save the rows as CSV and run `investors.py import FILE.csv`. Fix every
    refusal (a missing source, a phone number) by fixing the research.
-5. Run `investors.py rank --write` (with `--stage --sectors --geo --ask` the
+4. Run `investors.py rank --write` (with `--stage --sectors --geo --ask` the
    first time if the config is empty). Read the top ten with their reasons
    and check each fact you will quote.
-6. Show the user the ranked list with fits, reasons and links, and ask which
-   ones to approach.
+5. Show the user the ranked list: the fit, its reasons and the links, and for
+   each one **how they take pitches** when their own site says (a form, an
+   email address, an application, a fee), with its link. Close with **Be
+   ready for this:** the one hard question the research invites (a funded
+   rival, a check too big for the round), with its link. In a chat, a short
+   list of the best five or six, not a table. Then ask which ones to approach.
+6. **SEC filings come after the first list, never before it,** and only where
+   `investors.py formd` can run. Offer it once the list is shown: "Want me
+   to add who raised in your space from SEC filings? The SEC asks who is
+   asking, so it needs your name and email." On their yes, save their own
+   name and email as `sec_user_agent` (never yours, never a made-up one) and
+   run `investors.py formd --q "<a word in your space>" --since <18 months
+   ago>`. Who raised and how much is the comparable set, and the press
+   coverage of those rounds names the investors who led them: add those
+   rows and rank again. Reach EDGAR only through `investors.py formd`.
 7. Hand off to `/funder-closer`, which drafts one email per approved investor
    from `seed/investors.json` and sends nothing without the user's yes.
+
+## With no web search
+
+No web tools, or every search fails: name no investor, firm, check size, score
+or website. A remembered name may be wrong, closed or out of date, and they
+would pitch it. Not as a "preliminary" or "unverified" list either. Give
+these four things and nothing else, in under 150 words, as short lines with
+no table: no types of investor to chase, no round structure, no pitch.
+
+1. One line: "I can't search the web here, so I won't name investors from
+   memory."
+2. **Who fits you,** worked out only from what they gave: the stage, the
+   check to look for (5% to 50% of the raise: $20K to $200K for a $400K
+   round), the sectors in their own words, and the place.
+3. **Three searches to run,** written out with their words in them ("angel
+   investors <their city>", "pre-seed investors <their space>", "<a rival
+   they named> seed round investors").
+4. One question: "Paste an investor's page, or name the ones you have found,
+   and I'll check each against the six fit points. Which do you have?"
+
+An investor they name is theirs to name. Check it only against what they
+paste or tell you, and add nothing about it from memory: no focus, no check
+size, no address, no link. An email to it is written from their own facts,
+with a marked blank where the personal line goes ("[one line on why them,
+from their own site]") and the opt-out line at the end ("Not a fit? Reply
+'no' and I won't follow up.").
+
+## If you cannot run code here
+
+Without `investors.py`, do the fit check by hand, only on rows you read on
+the web or the person pasted. For each investor take the six parts of "How
+fit works" and say which fit, which do not and which you could not find, each
+fact with its link. Show the count and order the list by it: "fits 4 of 6:
+stage, sectors, check, place". Label the list "checked by hand, not by the
+tool". Never show a 0 to 100 fit: only `investors.py rank` produces that
+number.
 
 ## Example: the reel
 

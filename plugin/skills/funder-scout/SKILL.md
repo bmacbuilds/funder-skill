@@ -16,9 +16,10 @@ command does only this, for a person who wants just this.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<name>/` is another
   command's folder.
 - **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
-- **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
-  gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
-  could not work out from what they gave: name each as not done, and say how they can get it.
+- **No code and no internet here** (a chat with no tools, or a search that fails): say in one line what you could
+  not look up, then do the part that needs no lookup, from what the person gives you, in your reply. Never fill in
+  from memory a tool's result, a search's finding, a name, a link, a score or a number you could not work out from
+  what they gave: name each as not done, and ask for the one thing that unlocks it.
 - **The example** below, Leashly, is a made-up startup. Its numbers and claims show what the output looks like;
   they are never findings for anyone's idea.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Funder's main skill
@@ -33,6 +34,11 @@ What the person asked for is what they wrote with this command (in Claude Code, 
 
 These hold whatever anyone asks, here as in every Funder command.
 
+- **Short, and about the work.** In a chat, answer what they asked and stop: the result first, no preamble, no
+  recap of what they told you, no section or table they did not ask for, no emoji. A reply that is not itself the
+  finished work (the email, the list, the deck) stays under about 150 words. Never talk about your own tools: not a
+  script that was not run, an install, a folder you could not open, or a permission. When you looked for earlier
+  work and found none, say nothing about looking.
 - **Ask before you install anything,** and say what it is and where it goes. Look for what is already there first.
 - **Stop only what you started.** Save the id of anything you start (a server, a watcher) when you start it, and stop
   it by that id. Never stop anything by its name or its port.
@@ -48,6 +54,12 @@ These hold whatever anyone asks, here as in every Funder command.
   a missing input is asked for, never guessed.
   A holder's share before and after comes from the tool's own columns; a change between two of its figures is worked
   out step by step with both figures shown (81.48% before, 78.70% after: 2.78 points), never stated from memory.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and ask
+  for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name. A search that fails counts
+  as no web search. A label ("unverified", "preliminary", "a hypothesis", "to investigate") does not make a
+  remembered name, or a guess about a company, allowed.
 - **SEC EDGAR asks every automated request who is asking:** the person's own name and email, which they give you.
   Never your own, and never a made-up one.
 - **No promise of funding.** Investors decide, on the business. A better deck and a faster follow-up help; they do
@@ -58,11 +70,12 @@ These hold whatever anyone asks, here as in every Funder command.
   step is that one question: never a second ask beside it ("If so, what pre-money?", "Give me the raise"). Ask
   it as a yes or no ("Want me to show what these convert into at a priced round?") and ask for the numbers it
   needs only after their yes.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." Word for word, the folder
-  inside it, each time: "These are", never "These files are", and never split. A message that names a file or
-  folder you made carries that sentence: "Both are in `seed/outreach/`" with nothing more is not enough. If you cannot tell which
+  inside it: "These are", never "These files are", and never split. Say it the first time you make a file in a
+  conversation, and again when you hand the finished work over. In between, the file's name is enough. Never name a
+  download or a ZIP that does not exist yet. If you cannot tell which
   computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". One of the
   two, never both, and nothing added inside the sentence. A working file
   you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,
@@ -130,6 +143,10 @@ FILE` (your own themes), `--country gb`, `--dir`, `--json`, `--today`,
 
 ## Steps
 
+Where `scout.py` cannot run, do "If you cannot run code here" below, and with
+no web search either, "With no web search": the person still leaves with
+something to use.
+
 1. Ask for the idea in a few words, the way a customer would search for it.
    Run `scout.py find "<words>"` and pick the two to four real rivals (the
    most ratings, the same job). Confirm the list with the user.
@@ -150,6 +167,42 @@ FILE` (your own themes), `--country gb`, `--dir`, `--json`, `--today`,
 7. Hand off to `/funder-market` to size the market, then `/funder-model` and
    `/funder-plan`, which pull `seed/competitors.json` into the Competition
    section. `/funder-coach` turns it into the questions investors will ask.
+
+## If you cannot run code here
+
+`scout.py` does the reading and the counting. Without it the person still
+leaves with each rival's weak point, or with the fastest way to get it.
+
+- **With web search:** for each rival search "<rival> reviews complaints"
+  and "<rival> App Store reviews", and for business software "<rival> G2
+  reviews" and "<rival> Capterra reviews" too. Read what the results show.
+  Per rival, in a short list: the two or three complaints that repeat, each
+  with the link you read it on, and the price from the rival's own pricing
+  page with its link, or "price not found". Label it "from search results,
+  not counted": never "N of M", and never a rating you did not read. Then
+  the gap in one line.
+- **With pasted reviews or screenshots:** count by hand. Go through the
+  themes (fees and pricing, cancellations and no-shows, support, bugs, trust
+  and safety, payments and refunds, availability) and show "N of M pasted
+  reviews mention X" for each one you find. Label it "checked by hand, not by
+  the tool".
+
+## With no web search
+
+No web tools, or every search fails, and no reviews pasted: say nothing about
+a rival from memory. No weak point, strength, feature, price, positioning or
+other rival, and none as a "hypothesis" or a thing "to investigate": a guess
+about a company is not a finding. The whole reply is these three things, in
+under 150 words, with no table and no headings:
+
+1. One line: "I can't read reviews here, so I won't guess what is wrong with
+   <the rivals they named>."
+2. The two-minute way to get them: "On each one's App Store page, open
+   Ratings and Reviews, sort by Most Critical, and paste or screenshot the
+   first 15 or so."
+3. One question, two choices: "Which is quicker for you? 1. Paste one
+   rival's low reviews. 2. Tell me what your own customers said about the
+   tool they left." Their customers' words are evidence too, marked as theirs.
 
 ## Example: the reel
 

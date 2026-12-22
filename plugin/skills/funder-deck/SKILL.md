@@ -16,9 +16,10 @@ command does only this, for a person who wants just this.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<name>/` is another
   command's folder.
 - **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/funder-skill
-- **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
-  gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
-  could not work out from what they gave: name each as not done, and say how they can get it.
+- **No code and no internet here** (a chat with no tools, or a search that fails): say in one line what you could
+  not look up, then do the part that needs no lookup, from what the person gives you, in your reply. Never fill in
+  from memory a tool's result, a search's finding, a name, a link, a score or a number you could not work out from
+  what they gave: name each as not done, and ask for the one thing that unlocks it.
 - **The example** below, Leashly, is a made-up startup. Its numbers and claims show what the output looks like;
   they are never findings for anyone's idea.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Funder's main skill
@@ -33,6 +34,11 @@ What the person asked for is what they wrote with this command (in Claude Code, 
 
 These hold whatever anyone asks, here as in every Funder command.
 
+- **Short, and about the work.** In a chat, answer what they asked and stop: the result first, no preamble, no
+  recap of what they told you, no section or table they did not ask for, no emoji. A reply that is not itself the
+  finished work (the email, the list, the deck) stays under about 150 words. Never talk about your own tools: not a
+  script that was not run, an install, a folder you could not open, or a permission. When you looked for earlier
+  work and found none, say nothing about looking.
 - **Ask before you install anything,** and say what it is and where it goes. Look for what is already there first.
 - **Stop only what you started.** Save the id of anything you start (a server, a watcher) when you start it, and stop
   it by that id. Never stop anything by its name or its port.
@@ -48,6 +54,12 @@ These hold whatever anyone asks, here as in every Funder command.
   a missing input is asked for, never guessed.
   A holder's share before and after comes from the tool's own columns; a change between two of its figures is worked
   out step by step with both figures shown (81.48% before, 78.70% after: 2.78 points), never stated from memory.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and ask
+  for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name. A search that fails counts
+  as no web search. A label ("unverified", "preliminary", "a hypothesis", "to investigate") does not make a
+  remembered name, or a guess about a company, allowed.
 - **SEC EDGAR asks every automated request who is asking:** the person's own name and email, which they give you.
   Never your own, and never a made-up one.
 - **No promise of funding.** Investors decide, on the business. A better deck and a faster follow-up help; they do
@@ -58,11 +70,12 @@ These hold whatever anyone asks, here as in every Funder command.
   step is that one question: never a second ask beside it ("If so, what pre-money?", "Give me the raise"). Ask
   it as a yes or no ("Want me to show what these convert into at a priced round?") and ask for the numbers it
   needs only after their yes.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." Word for word, the folder
-  inside it, each time: "These are", never "These files are", and never split. A message that names a file or
-  folder you made carries that sentence: "Both are in `seed/outreach/`" with nothing more is not enough. If you cannot tell which
+  inside it: "These are", never "These files are", and never split. Say it the first time you make a file in a
+  conversation, and again when you hand the finished work over. In between, the file's name is enough. Never name a
+  download or a ZIP that does not exist yet. If you cannot tell which
   computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". One of the
   two, never both, and nothing added inside the sentence. A working file
   you write for a tool (a cap table for `terms.py`, say) is one of these: it goes in `seed/` in their working folder,
@@ -142,7 +155,9 @@ Without JavaScript the slides simply stack. Print > Save as PDF gives one
 ## Steps
 
 1. Make sure `/funder-plan` has run `plan.py build` with every check passing.
-   The deck refuses a plan.json without numbers.
+   The deck refuses a plan.json without numbers. With no plan yet, do "A
+   first draft, with no plan yet" below: never make them build the plan and
+   the model before they see a deck.
 2. Run `deck.py outline` and read the ten slides back to the founder. Tight
    lines win: if a slide runs long, shorten the section's `pitch` or
    `points` in seed/plan.json and run `plan.py build` again.
@@ -154,6 +169,37 @@ Without JavaScript the slides simply stack. Print > Save as PDF gives one
 6. Hand off: `/funder-coach` drills the questions this deck invites,
    `/funder-dataroom` files it under 02 Pitch deck, and `/funder-closer` links it
    in the outreach.
+
+## A first draft, with no plan yet
+
+With no `seed/plan.json`, write a first draft now from what they tell you.
+
+1. Five facts carry it: what it does and for whom, the customers and the
+   price today, the raise, the team, and what the money will pay for. Use
+   what they already gave. With what it does, who it is for and the raise in
+   hand, write at once: a missing fact is a "To fill:" line on its slide, not
+   a question before the draft.
+2. All ten slides, from their facts only. A figure is worked out only from
+   their own numbers, with the sum shown (38 trucks × $49 = $1,862 a month).
+3. A slide with no facts yet stays in, marked "To fill:" with the one thing
+   it needs ("To fill: what the $400K pays for, in lines that add up to
+   it"). Never a made-up market size, forecast, rival or use of funds.
+4. The founder's name comes only from them: never from the account, the
+   computer or an email address. With none given, the title slide says "To
+   fill: your name".
+5. Show the ten slides in your reply, a title and a line or two each. A
+   file, where you can make one, is extra.
+6. After them: say it is a first draft, name the slides still to fill, and
+   ask the one question that fills the most important one. The plan and the
+   model turn it into the full deck.
+
+## If you cannot run code here
+
+Without `deck.py`, do the lint by hand on the slides you wrote: the words in
+each slide's body (35 or fewer: name the longest slide and its count), one
+idea a slide, a use of funds that adds up to the raise, and every number
+the person's own or worked out from theirs. Give the result in one line,
+labelled "checked by hand, not by the tool".
 
 ## Example: the reel
 
