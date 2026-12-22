@@ -64,6 +64,10 @@ the date). `--json` on batch, outbox, due, inbox and status.
 - **Your real name and the opt-out line.** `founder.name` must be a real name
   ("Your Name" is refused). Every intro and follow-up carries "Not a fit?
   Reply 'no' and I won't follow up." A batch whose .eml lost it is refused.
+  The line is for emails only. An investor who takes an application or a
+  form gets no email and no opt-out line: write what its own page says the
+  form asks for, part by part, from the person's facts. A part they have
+  not given is "To fill:".
 - **The yes.** `approve` takes the user's reply word for word and the batch id
   `batch` printed. It counts only a reply that starts with "yes" and has no
   condition in it: "sure", "ok", "yes but drop Marcus", "yes tomorrow",

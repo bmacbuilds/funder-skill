@@ -72,6 +72,10 @@ ranked.
   what a search result shows, and nothing else.
 - **A source on every row.** `import` and `add` refuse a row without an
   https link; `rank` refuses one that lost it.
+- **A fit point needs the investor's own page or the press.** A stage, a
+  check size, a sector or a place that only a directory or a third-party
+  profile gives goes in `notes` as "a directory says", and its own column
+  stays empty, so it earns no point.
 - **Never collect phone numbers or home addresses.** Such columns are dropped
   with a note, and a row with a phone number in its text is refused. Use the
   email a firm publishes for pitches; the tool warns on personal-style
@@ -105,8 +109,10 @@ ranked.
 4. Run `investors.py rank --write` (with `--stage --sectors --geo --ask` the
    first time if the config is empty). Read the top ten with their reasons
    and check each fact you will quote.
-5. Show the user the ranked list: the fit, its reasons and the links, and for
-   each one **how they take pitches** when their own site says (a form, an
+5. Show the user the ranked list. Open it with the stage you worked out,
+   when they did not name one: "I'm treating this as pre-seed: tell me if
+   that's wrong." Then the fit, its reasons and the links, and for each one
+   **how they take pitches** when their own site says (a form, an
    email address, an application, a fee), with its link. Close with **Be
    ready for this:** the one hard question the research invites (a funded
    rival, a check too big for the round), with its link. In a chat, a short
@@ -121,7 +127,10 @@ ranked.
    coverage of those rounds names the investors who led them: add those
    rows and rank again. Reach EDGAR only through `investors.py formd`.
 7. Hand off to `/funder-closer`, which drafts one email per approved investor
-   from `seed/investors.json` and sends nothing without the user's yes.
+   from `seed/investors.json` and sends nothing without the user's yes. An
+   investor who takes an application or a form gets no email: write what
+   its own page says the form asks for, part by part, from the person's
+   facts, with no opt-out line. A part they have not given is "To fill:".
 
 ## With no web search
 
@@ -154,10 +163,15 @@ from their own site]") and the opt-out line at the end ("Not a fit? Reply
 Without `investors.py`, do the fit check by hand, only on rows you read on
 the web or the person pasted. For each investor take the six parts of "How
 fit works" and say which fit, which do not and which you could not find, each
-fact with its link. Show the count and order the list by it: "fits 4 of 6:
-stage, sectors, check, place". Label the list "checked by hand, not by the
-tool". Never show a 0 to 100 fit: only `investors.py rank` produces that
-number.
+fact with its link. A part counts only where the investor's own page or the
+press backs it, with that page linked. Show the count and the parts that
+count, and order the list by the count: "fits 3 of 6: stage, check, place".
+What only a directory or a third-party profile says is shown as "a directory
+says", with its link, and earns no point. An investor you researched stays
+on the list with a low count: say what its own page does show. Label the
+list "checked by hand, not by the tool: a point counts only where the
+investor's own page or the press backs it". Never show a 0 to 100 fit: only
+`investors.py rank` produces that number.
 
 ## Example: the reel
 

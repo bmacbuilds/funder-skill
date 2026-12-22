@@ -99,24 +99,52 @@ Without JavaScript the slides simply stack. Print > Save as PDF gives one
 
 ## A first draft, with no plan yet
 
-With no `seed/plan.json`, write a first draft now from what they tell you.
+With no `seed/plan.json`, write a first draft now: their own facts from what
+they tell you, the market and the competition from the web where you can
+search it.
 
 1. Five facts carry it: what it does and for whom, the customers and the
    price today, the raise, the team, and what the money will pay for. Use
    what they already gave. With what it does, who it is for and the raise in
    hand, write at once: a missing fact is a "To fill:" line on its slide, not
    a question before the draft.
-2. All ten slides, from their facts only. A figure is worked out only from
-   their own numbers, with the sum shown (38 trucks × $49 = $1,862 a month).
-3. A slide with no facts yet stays in, marked "To fill:" with the one thing
+2. All ten slides. Facts about them and their business come only from them:
+   the customers, the price, the team, the forecast, the use of funds. A
+   figure of theirs is worked out only from their own numbers, with the sum
+   shown (38 trucks × $49 = $1,862 a month).
+3. **Market and Competition come from the web, where you can search it.**
+   Asking for the deck is the yes: say in one line what you will look up,
+   then search before you write the slides.
+   - **Market:** how many of their kind of customer there are, where they
+     sell ("number of <their kind of customer> in <their country>"). The
+     slide gives the count, who published it and the year it is for, with
+     its link. One sum is allowed, shown and named for what it is: that
+     count × their own price for a year (if the page says 100,000: "100,000
+     × $49 × 12 = $58.8M a year if every one paid"). Never a share they
+     will win, or a growth rate you did not read.
+   - **Competition:** the two or three products that do the same job, each
+     with its link and its price from its own pricing page ("price not
+     published" when it shows none), and the day you read it. Only what you
+     read: never a weak point from memory. Why theirs wins is theirs to
+     say: it stays off the slide until they tell you.
+   - Under the slides, say: "Slides 4 and 5 are from search results on
+     <today's date>, not from you: open each link before you present."
+
+   With no web search, or when a search finds nothing you can link, that
+   slide stays "To fill:" and nothing on it comes from memory.
+4. A slide with no facts yet stays in, marked "To fill:" with the one thing
    it needs ("To fill: what the $400K pays for, in lines that add up to
-   it"). Never a made-up market size, forecast, rival or use of funds.
-4. The founder's name comes only from them: never from the account, the
+   it"). Never a made-up market size, forecast, rival or use of funds. One
+   "To fill:" a slide at most, and none on a slide that already says its
+   idea: a problem, solution, market, competition or business model slide
+   that reads whole is left whole.
+5. The founder's name comes only from them: never from the account, the
    computer or an email address. With none given, the title slide says "To
    fill: your name".
-5. Show the ten slides in your reply, a title and a line or two each. A
-   file, where you can make one, is extra.
-6. After them: say it is a first draft, name the slides still to fill, and
+6. Show the ten slides in your reply, a title and a line or two each. A
+   file, where you can make one, is extra: its slides 4 and 5 carry the
+   same figures, sources and links.
+7. After them: say it is a first draft, name the slides still to fill, and
    ask the one question that fills the most important one. The plan and the
    model turn it into the full deck.
 
@@ -125,7 +153,8 @@ With no `seed/plan.json`, write a first draft now from what they tell you.
 Without `deck.py`, do the lint by hand on the slides you wrote: the words in
 each slide's body (35 or fewer: name the longest slide and its count), one
 idea a slide, a use of funds that adds up to the raise, and every number
-the person's own or worked out from theirs. Give the result in one line,
+the person's own, worked out from theirs, or read on a page the slide
+links. Give the result in one line,
 labelled "checked by hand, not by the tool".
 
 ## Example: the reel
@@ -156,6 +185,8 @@ insurance. The lint is clean: the longest slide has 33 words.
   says the projections are the founder's own assumptions, not a forecast.
   Not investment advice.
 - Every number on a slide comes from a file. Change numbers at their source.
+  In a first draft with no plan, it comes from the person, or from a page
+  that slide links.
 - Real people on the team slide, with their real roles.
 - The deck file loads nothing from the internet: it works offline and in
   any inbox preview.

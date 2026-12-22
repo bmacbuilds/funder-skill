@@ -74,8 +74,9 @@ nobody is there to say yes. Set it up only on their yes.
 The first time you make a file in a conversation (the page, a draft), and again when you hand the finished work
 over, unless you know it is on their own computer, say exactly:
 "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download them if your app offers it, or
-copy the text: I can show any of them here in full." In between, the file's name is enough. If you cannot tell
-which computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+copy the text: I can show any of them here in full." In between, the file's name is enough. Name the file first
+("I saved the page as `seed/Funder Today.html`."), and give the folder by its short name (`seed`). A folder under
+`/tmp`, or one you cannot place, gets "These may not be on your computer: `seed`." as the first sentence instead.
 
 ## Never
 

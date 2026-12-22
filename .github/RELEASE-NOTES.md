@@ -1,3 +1,13 @@
+# Funder 1.6.5
+
+- **Your first pitch deck arrives with Market and Competition filled from web search,** each figure with its link and date. Your own numbers still come only from you.
+- **Investor lists say the stage Funder assumed,** and count a fit point only where the investor's own page or the press backs it.
+- **An investor who takes applications gets the application's parts,** not an email.
+- **Funder names each file it saved,** and asks whose computer it is before telling you how to get it.
+- **Asked what cap to ask for, Funder shows what each one costs you** and what public reports say, and leaves the number to you.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/funder-skill
+
 # Funder 1.6.4
 
 - **No made-up investors.** With no web search, Funder says so, tells you what kind of investor fits your round, and checks any you paste. It names no investor, score or website from memory.

@@ -4,13 +4,15 @@ Take a startup from idea to a funded round in Claude or ChatGPT: market, model, 
 
 Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
+Bonus: claim your free AI Bio so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
+
 ## What would you like to do?
 
 1. **Find my competitors' weak points.**
 2. **Who should I pitch for my raise?**
 3. **Show me what Funder can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.4/funder/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.5/funder/SKILL.md
 
 **What it sends:** nothing to us. Funder has no server, no account, no analytics and no tracking.
 
