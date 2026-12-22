@@ -2,7 +2,7 @@
 
 Take a startup from idea to a funded round in Claude or ChatGPT: market, model, deck, investors and outreach for your yes.
 
-Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
+Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
 ## What would you like to do?
 
@@ -10,7 +10,7 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
 2. **Who should I pitch for my raise?**
 3. **Show me what Funder can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.2/funder/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/funder-skill/v1.6.3/funder/SKILL.md
 
 **What it sends:** nothing to us. Funder has no server, no account, no analytics and no tracking.
 
