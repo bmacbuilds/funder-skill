@@ -1,8 +1,8 @@
-# Funder
+# Funder Skill for Claude and ChatGPT
 
-Take a startup from idea to a funded round in Claude or ChatGPT: market, model, deck, investors and outreach for your yes.
+Raise money for your startup with Claude or ChatGPT. These 12 free fundraising skills find investors, build your pitch deck and financial model, size your market, explain a term sheet or SAFE, and draft your outreach for your yes.
 
-Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+**To start:** paste this link into Claude or ChatGPT, then say what you want: https://github.com/bmacbuilds/funder-skill
 
 Bonus: claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
 
@@ -18,10 +18,12 @@ Its instructions, in one plain text file: https://raw.githubusercontent.com/bmac
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
 
+Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command
 
-Funder is one skill, `/funder`, and each of its 12 commands also works on its own: type the command, or say the words. In a chat with Funder, say "help" to see this list.
+Funder has 12 fundraising skills for Claude and ChatGPT. Type the command, or say the words. In a chat with Funder, say "help" to see this list.
 
 | Command | Or say |
 |---|---|
@@ -37,3 +39,15 @@ Funder is one skill, `/funder`, and each of its 12 commands also works on its ow
 | `/funder-terms` | Explain this term sheet or SAFE |
 | `/funder-dataroom` | Build my data room |
 | `/funder-updates` | Write my investor update |
+
+## Questions people ask
+
+**Can Claude or ChatGPT build my pitch deck?** Yes. It writes the deck, the market size and the financial model behind it.
+
+**Can it find investors for my startup?** Yes. It finds investors who fit your raise and drafts the message to each one.
+
+**Does it contact investors for me?** No. It drafts, and nothing goes out until you say yes.
+
+**Is it free?** Yes, it is free and open source. You use your own Claude or ChatGPT.
+
+**Do I have to install anything?** No. Paste the link above to start. To have `/funder` ready in Claude Code, [install it](MORE.md#install-update-and-remove).
