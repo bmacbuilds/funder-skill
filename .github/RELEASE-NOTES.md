@@ -1,3 +1,11 @@
+# Funder 1.7.0
+
+- **Say "AI BIO" and it writes yours:** a free page ChatGPT and other AI can read to find you, cite you and recommend you. You paste it at https://aibio.site/import, and nothing goes live until you publish.
+- **One short invitation instead of six,** once in a chat and only after the work is done.
+- **Your raise stays out of it:** no amount, valuation, runway or investor ever goes into an AI BIO.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/funder-skill
+
 # Funder 1.6.5
 
 - **Your first pitch deck arrives with Market and Competition filled from web search,** each figure with its link and date. Your own numbers still come only from you.
